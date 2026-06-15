@@ -33,7 +33,7 @@ Covers:
     'category': 'Fleet',
     'depends': ['base', 'fleet', 'mail'],
     'external_dependencies': {
-        'python': ['requests', 'paho', 'geopy', 'jwt'],
+        'python': ['requests', 'paho-mqtt', 'geopy', 'PyJWT'],
     },
 
     # -----------------------------------------------------------------------
